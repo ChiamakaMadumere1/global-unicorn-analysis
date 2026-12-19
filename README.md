@@ -91,10 +91,9 @@ All KPI cards and charts update automatically when a slicer is selected.
 - Power BI Service for publishing
 
 ## Files in This Repository
-- `Global_Unicorn_Landscape_Dashboard.pbix` - Power BI file
-- `dashboard.png` - Dashboard screenshot
-- `dataset.png` - Dataset preview screenshot
-- `transformation.png` - Power Query transformation screenshot
+- `dashboard.PNG` - Dashboard screenshot
+- `data_preview.PNG` - Dataset preview screenshot
+- `data_transformation.PNG` - Power Query transformation screenshot
 - `Unicorn_Companies.csv` - Source dataset
 
 ## Author
