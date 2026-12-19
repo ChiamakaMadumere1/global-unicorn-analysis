@@ -37,7 +37,7 @@ View the published Power BI dashboard here: [Click Here](https://app.powerbi.com
 ## Data Transformation
 Done in Power Query before building visuals:
 
-![Data Transformation]
+![Data Transformation](data_transformation.PNG)
 
 1. *Valuation cleaned:* Converted text like $180B to a currency number, $180,000,000,000, so Power BI could sum it for Total Market Cap
 2. *Funding cleaned:* Converted text like $8B and $450M to currency numbers, for example $8,000,000,000 and $450,000,000
