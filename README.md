@@ -44,7 +44,60 @@ Done in Power Query before building visuals:
 3. *Year Joined created:* Extracted the year from Date Joined for the trend line chart
 4. *Data types checked:* Valuation and Funding as currency, Date Joined as date, Year Joined and Year Founded as whole numbers, Industry/Country/Continent as text
 
+## KPI Cards
+| KPI | Value | Meaning |
+| --- | --- | --- |
+| Total Market Cap | $3.71T | Combined valuation of all 1,074 unicorns |
+| Unicorn Count | 1,074 | Total number of unicorn companies |
+| Average Valuation | $3.46bn | Mean valuation per company |
+| Average Years to Unicorn | 7 years | Average time from founding to $1B valuation |
 
+## Dashboard Visuals
 
+### 1. New Unicorns by Year
+Line chart showing unicorn creation over time. Growth was slow before 2014, increased steadily, and peaked sharply around 2021 with about 500 new unicorns, before dropping in 2022.
+
+### 2. Valuation by Industry
+Bar chart of the Top 4 industries by total valuation:
+1. Fintech - highest valuation, over $1.0T
+2. Internet Software & Services
+3. E-commerce & Direct-to-Consumer
+4. Artificial Intelligence
+
+### 3. Funding Raised vs. Valuation
+Scatter plot with Funding on the x-axis and Valuation on the y-axis. Most companies cluster at low funding and low valuation, with a few major outliers like ByteDance at $180B valuation.
+
+### 4. Valuation by Country
+Map visual showing valuation by country. The United States has the largest share, followed by China and India.
+
+## Filters / Slicers
+- **Industry:** Filter all visuals by sector
+- **Continent:** Filter all visuals by continent
+
+All KPI cards and charts update automatically when a slicer is selected.
+
+## Key Insights
+1. The unicorn market is worth $3.71 trillion across 1,074 companies
+2. Fintech is the most valuable unicorn industry globally
+3. 2021 was the peak year for new unicorn creation
+4. The average company takes 7 years to reach unicorn status
+5. The United States dominates global unicorn valuation
+6. Higher funding does not always guarantee the highest valuation, as shown by outliers in the scatter plot
+
+## Tools Used
+- Microsoft Power BI Desktop
+- Power Query Editor for transformation
+- DAX for KPI measures
+- Power BI Service for publishing
+
+## Files in This Repository
+- `Global_Unicorn_Landscape_Dashboard.pbix` - Power BI file
+- `dashboard.png` - Dashboard screenshot
+- `dataset.png` - Dataset preview screenshot
+- `transformation.png` - Power Query transformation screenshot
+- `Unicorn_Companies.csv` - Source dataset
+
+## Author
+Madumere Amaka Queenet
 
 
