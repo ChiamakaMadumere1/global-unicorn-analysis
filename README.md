@@ -40,7 +40,7 @@ Done in Power Query before building visuals:
 ![Data Transformation](data_transformation.PNG)
 
 1. *Valuation cleaned:* Converted text like $180B to a currency number, $180,000,000,000, so Power BI could sum it for Total Market Cap
-2. *Funding cleaned:* Converted text like $8B and $450M to currency numbers, for example $8,000,000,000 and $450,000,000
+2. *Funding cleaned:* Converted text like $8B and $476M to currency numbers, for example $8,000,000,000 and $476,000,000
 3. *Year Joined created:* Extracted the year from Date Joined for the trend line chart
 4. *Data types checked:* Valuation and Funding as currency, Date Joined as date, Year Joined and Year Founded as whole numbers, Industry/Country/Continent as text
 
