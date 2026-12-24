@@ -94,7 +94,7 @@ All KPI cards and charts update automatically when a slicer is selected.
 - `dashboard.PNG` - Dashboard screenshot
 - `data_preview.PNG` - Dataset preview screenshot
 - `data_transformation.PNG` - Power Query transformation screenshot
-- `Unicorn_Companies.csv` - Source dataset
+- `Unicorn_Companies.xlsx` - Source dataset
 
 ## Author
 Madumere Amaka Queenet
